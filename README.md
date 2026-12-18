@@ -2,7 +2,7 @@
 
 **Autor:** Iñaki Celorrio  
 **Curso:** Herramientas básicas para el Análisis de Datos  
-**Cohorte:** No especificada por el curso 
+**Cohorte:** No especificada por el curso.
 
 ## Objetivo del proyecto
 
@@ -10,21 +10,23 @@ Este proyecto analiza el desempeño comercial y la rentabilidad de Global Supers
 
 ## Dataset
 
-Se utilizó el dataset Global Superstore, obtenido de [Kaggle — Chandra Shekhar](https://www.kaggle.com/shekpaul/global-superstore). La base contiene 51.290 registros y 24 columnas originales, correspondientes al período 2011–2014.
+Se utilizó el dataset [Global Superstore — Kaggle](https://www.kaggle.com/datasets/shekpaul/global-superstore), de Chandra Shekhar. El análisis se concentra en la hoja Orders, que contiene 51.290 registros y 24 columnas originales, correspondientes al período 2011–2014.
 
 ## Metodología y herramientas
 
 El trabajo se desarrolló en tres etapas:
 
-- **Python:** utilizando Pandas, Matplotlib y Seaborn para importar, evaluar, limpiar y preparar los datos, realizar análisis exploratorios y construir visualizaciones.
-- **Power BI:** para desarrollar un dashboard interactivo con tres indicadores principales, cinco visualizaciones y filtros por fecha, mercado, región, segmento y categoría.
-- **GitHub:** para organizar, documentar y publicar los archivos del proyecto.
+- **Python:** mediante Pandas, Matplotlib y Seaborn se realizó la carga, auditoría, limpieza y preparación de los datos, junto con el análisis exploratorio y la construcción de cuatro visualizaciones.
+- **Power BI:** se creó un dashboard interactivo de dos páginas con tres indicadores principales, cinco visualizaciones y filtros globales por fecha, mercado, región, segmento y categoría.
+- **GitHub:** se utilizó para organizar, documentar y publicar los archivos del proyecto.
+
+Durante la preparación se revisaron valores nulos, duplicados, tipos de datos, consistencia de fechas y posibles valores atípicos. También se generaron variables derivadas para facilitar el análisis.
 
 ## Principales resultados
 
 El análisis identificó ventas totales por 12.642.501,91 y un beneficio neto de 1.467.457,29, con un margen de beneficio del 11,61%.
 
-Technology fue la categoría con mayores ventas. Dentro de las subcategorías, Copiers presentó el mayor beneficio neto, mientras que Tables registró un resultado neto negativo. También se observó una asociación entre los niveles elevados de descuento y una mayor proporción de registros con pérdidas.
+Technology fue la categoría con mayores ventas. Copiers presentó el mayor beneficio neto entre las subcategorías, mientras que Tables registró un resultado neto negativo. También se observó una asociación entre los niveles elevados de descuento y una mayor proporción de registros con pérdidas.
 
 El análisis temporal mostró una tendencia general creciente de ventas y beneficios, con valores más elevados durante los cuartos trimestres.
 
@@ -32,8 +34,16 @@ El análisis temporal mostró una tendencia general creciente de ventas y benefi
 
 - [Dataset original](data/raw/Global%20Superstore.xls)
 - [Dataset preparado](data/processed/global_superstore_preparado.csv)
-- [Notebook de Python](notebooks/analisis_global_superstore.ipynb)
+- [Notebook de análisis en Python](notebooks/Global_superstore_analisis.ipynb)
 - [Dashboard de Power BI](dashboard/Global%20Superstore%20-%20Analisis%20comercial%20y%20rentabilidad.pbix)
 - [Capturas del dashboard](dashboard/capturas/)
 
-Las visualizaciones y capturas fueron elaboradas para este proyecto. La fuente de los datos se encuentra enlazada en la sección Dataset.
+## Referencias
+
+- [Dataset original — Kaggle](https://www.kaggle.com/datasets/shekpaul/global-superstore)
+- [Pandas — Documentación oficial](https://pandas.pydata.org/docs/)
+- [Matplotlib — Documentación oficial](https://matplotlib.org/stable/)
+- [Seaborn — Documentación oficial](https://seaborn.pydata.org/)
+- [Microsoft Power BI — Documentación oficial](https://learn.microsoft.com/es-es/power-bi/)
+
+Las visualizaciones y capturas incluidas fueron elaboradas para este proyecto. No se utilizaron imágenes externas.
