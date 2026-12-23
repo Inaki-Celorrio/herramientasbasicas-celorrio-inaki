@@ -2,7 +2,7 @@
 
 **Autor:** Iñaki Celorrio  
 **Curso:** Herramientas básicas para el Análisis de Datos  
-**Cohorte:** No especificada por el curso.
+**Cohorte:** 186376
 
 ## Objetivo del proyecto
 
